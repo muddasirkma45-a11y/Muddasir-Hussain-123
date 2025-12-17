@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Omni-Studio",
+  "description": "A comprehensive suite of Gemini-powered tools including Live Audio, Veo Video Generation, Pro Image Creation, Grounded Chat, and Multimodal Analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
